@@ -1,7 +1,7 @@
 const EPS = 1e-9;
 
 const DATOS_USUARIO = {
-  nombre: "Jose Valle Dávila",
+  nombre: "Jonathan Josué valle Dávila",
   grupo: "DI12C"
 };
 
